@@ -77,11 +77,17 @@ SELECT current_database(), current_user;
 9. Подключение к PostgreSQL через pgAdmin
 Для графического управления базой данных используется pgAdmin 4.
 Подключение выполняется по адресу localhost и порту 5436.
+
 Host: localhost
+
 Port: 5436
+
 Database: postgresID
+
 User: postgres
+
 Password: postgres
+
 SSL: Disable
 
 ![Screenshot_3](https://github.com/user-attachments/assets/f31d24f3-bd66-4b9a-861d-aa0bd1ab7728)
